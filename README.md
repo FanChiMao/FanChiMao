@@ -29,11 +29,11 @@
 ### 🎵  Recent Music I Heard
 
 <div align='center' valign="middle">
-  <img src="images/applemusic.svg?timestamp=1796079187" alt="Apple Music" width="300" height="auto" />
+  <img src="images/applemusic.svg?timestamp=1796144842" alt="Apple Music" width="300" height="auto" />
 </div>
 <div align='center' valign="middle">  
   
-Updated Time: 2026/12/01 06:53:07 UTC+8
+Updated Time: 2026/12/02 01:07:22 UTC+8
 
 </div>
 </table>
