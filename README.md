@@ -1,9 +1,12 @@
 # 👋 Hello World, I'm Chi-Mao Fan
-![VisitorsCount](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFanChiMao&label=Profile%20views&countColor=%23007EC6&style=flat)
 
 <div align=center>
 <a href="https://52hzfan.com" target="_blank"><img src="https://github.com/FanChiMao/FanChiMao/blob/main/images/result.gif" /><a/>  
 </div>
+
+[![Live Demo](https://52hzfan.com/badges/ailab.svg)](https://52hzfan.com/ailab)
+![VisitorsCount](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFanChiMao&label=Profile%20views&countColor=%23007EC6&style=flat)
+
 
 ### 👨🏻‍💻  About Me 
 - 🧰 AI R&D Engineer Dept., DIT Div., [**ASUSTeK**](https://www.asus.com/) Inc.  
