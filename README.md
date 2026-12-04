@@ -5,10 +5,6 @@
 <a href="https://52hzfan.com" target="_blank"><img src="https://github.com/FanChiMao/FanChiMao/blob/main/images/result.gif" /><a/>  
 </div>
 
-<table>
-  <tr>
-    <td valign="top" width="450">
-
 ### 👨🏻‍💻  About Me 
 - 🧰 AI R&D Engineer Dept., DIT Div., [**ASUSTeK**](https://www.asus.com/) Inc.  
 - 🎓 M.S. degree from [**National Chung Hsing University**](http://www.ee.nchu.edu.tw)  
@@ -21,24 +17,6 @@
 - 📑 My [**thesis**](https://github.com/FanChiMao/SRMNet-thesis) (IEEE 2022 Best Dissertation Awards)
 - 🌏 My personal [**website**](https://52hzfan.com)
 - 📝 My [**resume**](https://docs.google.com/document/d/1MEseTKjMAqNhq5eezhyQlgMZ0s6d2Z3vgm2GOIpg8SI/edit#heading=h.yi4ugqaoamaf)  
-
-    </td>
-  
-    <td valign="top" width="450" >
-
-### 🎵  Recent Music I Heard
-
-<div align='center' valign="middle">
-  <img src="images/applemusic.svg?timestamp=1796349059" alt="Apple Music" width="300" height="auto" />
-</div>
-<div align='center' valign="middle">  
-  
-Updated Time: 2026/12/04 09:50:59 UTC+8
-
-</div>
-</table>
-
-
 
 
 ## 📃 Repositories (Publication)  
